@@ -76,25 +76,3 @@ Collects, analyzes and acts on telemetry from the Azure environment. It gathers 
 
 ### Azure Service Health
 Azure Service Health provides up-to-date status information about the health of Azure services.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
