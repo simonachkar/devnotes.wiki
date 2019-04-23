@@ -49,3 +49,12 @@ These are some of the potential cumulative downtimes for various SLA levels over
 99.9 |	10.1 minutes |	43.2 minutes |	8.76 hours
  99.99	| 1.01 minutes	| 4.32 minutes | 52.56 minutes
 99.999 | 6 seconds |	25.9 seconds |	5.26 minutes
+
+### Service Credits
+If Azure underperform the user receives some credits. 
+
+MONTHLY UPTIME PERCENTAGE | SERVICE CREDIT PERCENTAGE
+--- | ---
+< 99.9 | 10
+< 99 |	25
+< 95 | 100
