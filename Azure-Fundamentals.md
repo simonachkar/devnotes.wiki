@@ -7,14 +7,10 @@ This is a [Learning Path](https://docs.microsoft.com/en-ca/learn/paths/azure-fun
 
 ### Content
 1. Principles of cloud computing 
-2. Introduction to Azure 
-3. Azure architecture and service guarantees 
-4. Create an Azure account 
-5. Manage services with Azure portal 
-6. Azure compute options
-7. Azure data storage options 
-8. Azure networking options 
-9. Security, responsibility and trust in Azure 
-10. Apply and monitor infrastructure standards with Azure Policy
-11. Control and organize Azure resources with Azure Resource Manager 
-12. Predict costs and optimize spending for Azure
+1. Introduction to Azure 
+1. Azure architecture and service guarantees 
+1. Azure Core Services
+1. Security, responsibility and trust in Azure 
+1. Apply and monitor infrastructure standards with Azure Policy
+1. Control and organize Azure resources with Azure Resource Manager 
+1. Predict costs and optimize spending for Azure
