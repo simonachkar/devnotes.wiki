@@ -47,19 +47,19 @@ Initiatives are used to manage many Azure policies.  Initiative definitions simp
 > Even if you have a single policy, we recommend using initiatives if you anticipate increasing the number of policies over time
 
 ## Azure Management Groups
-Azure allows an organization to configure access, permissions, resources, etc, for a specific division of a company (HR, Marketing, IT, …) . 
+Azure allows an organization to configure access, permissions, resources, etc, for a specific division of a company (HR, Marketing, IT, …). 
 
 ![Figure](https://docs.microsoft.com/en-ca/learn/modules/intro-to-governance/media/4-management-groups-tree.png)
 
 ## Azure Blueprint
-Azure Blueprint  tools help with auditing, traceability, and compliance with deployments. It allows to define a *repeatable set of Azure resources* that implement unique standards, patterns, and requirements. 
+Azure Blueprint tools help with auditing, traceability, and compliance with deployments. It allows defining a *repeatable set of Azure resources* that implement unique standards, patterns, and requirements. 
 
 Blueprint enables development teams to rapidly build and deploy new environments following the organizational compliance with a set of built-in components that speed up development and delivery.
 
 ### Azure Blueprints vs Azure Resource Manager Templates
 When Azure Resource Manager Templates deploy resources, they have no active relationship with the deployed resources (they exist in a local environment or source control). 
 
-With Azure Blueprint, each deployment is tied to an Azure Blueprint package. This means that the relationship with resources will be maintained, even after deployment. Managing relationships, in this way, improves auditing and tracking capabilities.
+With Azure Blueprint, each deployment is tied to an Azure Blueprint package. This means that the relationship with resources will be maintained, even after deployment. Managing relationships, in this way, improve auditing and tracking capabilities.
 
 ## Monitor service health
 Azure provides two primary services to monitor the health of your apps and resources.
@@ -67,7 +67,7 @@ Azure provides two primary services to monitor the health of your apps and resou
 2. Azure Service Health
 
 ### Azure Monitor
-Collects, analyzes and acts on telemetry from the Azure environment. It gathers information from different sources: 
+Collects, analyzes, and acts on telemetry from the Azure environment. It gathers information from different sources: 
 * Application monitoring data (Data about the performance and functionality of the code you have written, regardless of its platform)
 * Guest OS monitoring data (Data about the operating system on which your application is running. This could be running in Azure, another cloud, or on-premises)
 * Azure resource monitoring data (Data about the operation of an Azure resource)
