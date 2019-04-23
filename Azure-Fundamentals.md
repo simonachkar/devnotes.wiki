@@ -6,11 +6,11 @@ Azure Fundamentals covers all you need to know about cloud services and how thos
 This is a [Learning Path](https://docs.microsoft.com/en-ca/learn/paths/azure-fundamentals/) provided by Microsoft. It is to prepare for the **Exam AZ-900: Microsoft Azure Fundamentals**
 
 ### Content
-1. <a href="https://github.com/simonachkar/devnotes/wiki/azure-fundamentals/Principles-of-Cloude-Computing">Principles of cloud computing</a>
-1. <a href="https://github.com/simonachkar/devnotes/wiki/azure-fundamentals/Intoduction-to-Azure">Introduction to Azure</a>
-1. <a href="https://github.com/simonachkar/devnotes/wiki/azure-fundamentals/Azure-architecture-and-service-guarantees">Azure architecture and service guarantees</a>
-1. <a href="https://github.com/simonachkar/devnotes/wiki/azure-fundamentals/Azure-Core-Services">Azure Core Services</a>
-1. <a href="https://github.com/simonachkar/devnotes/wiki/azure-fundamentals/Security">Security</a>
-1. <a href="https://github.com/simonachkar/devnotes/wiki/azure-fundamentals/Azure-Policy">Azure Policy</a>
-1. <a href="https://github.com/simonachkar/devnotes/wiki/azure-fundamentals/Azure-Resource-Manager">Azure Resource Manager</a>
-1. <a href="https://github.com/simonachkar/devnotes/wiki/azure-fundamentals/Costs-and-Spending">Costs and Spending</a>
+1. [Principles of cloud computing](Principles-of-cloud-computing)
+1. [Introduction to Azure](Introduction-to-Azure)
+1. [Azure architecture and service guarantees](Azure-architecture-and-service-guarantees)
+1. [Azure Core Services](Azure-Core-Services)
+1. [Azure Security](Azure-Security)
+1. [Azure Policy](Azure-Policy)
+1. [Azure Resource Manager](Azure-Resource-Manager)
+1. [Costs and Spending](Costs-and-Spending)
