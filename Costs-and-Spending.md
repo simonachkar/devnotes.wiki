@@ -9,9 +9,11 @@ When predicting Azure costs, one should ask themselves the following questions:
 * Sign enterprise agreement with Azure
 * Need to spend a negotiated amount on Azure services (paid annually)
 * Have access to customized Azure pricing
+
 *Web Direct*
 * Pay general public prices 
 * Monthly billing access through Azure Website
+
 *Cloud Solution Provider (CSP)*
 * Microsoft partner companies
 * Build solutions on top of Azure for their customers
