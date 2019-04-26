@@ -1,5 +1,5 @@
 ## Creating a Cosmos DB Account
-A Cosmos DB account is an Azure resource that organizes the databases. It connects to the Azure subscription for billing purposes.
+A Cosmos DB account is a container for one or more databases. It connects to the Azure subscription for billing purposes.
 
 When creating a Cosmos DB account, you choose the account’s name as well as the API. The API determines the way you want to interact with the database in the application, there are 5 APIs:
 * Core (SQL) (document database, the database will be queryable)
@@ -33,10 +33,26 @@ While estimating Request Unit, consider the following:
 
 If you exceed the throughput limits your request will be rate-limited. When a request is rate-limited, the request has to be retried again after a specified time interval.
 
-* Minimum: 400 RU/s 
+* Minimum: 400 RU/s (1000 RU/s if you want to enable automatic scaling)
 * Maximum: 250,000 RU/s
 
 ## Partition Key
 A partition key is a value set once a collection is created and it cannot be changed without recreating the collection. A partition key helps create a partition strategy which will help scale-out instead of scaling-up.
 
 A partition key organized the data into logical divisions, it can be `userID`, `productId`, etc... You'd want to distribute requests to avoid a **hot partition**, which is a single partition that has a lot more requests than the others.  
+
+# Cosmos DB Cheatsheet 📝
+```shell
+# Creating a Cosmos DB account
+az cosmosdb create --resource-group $RESOURCE_GROUP --name $ACCOUNT_NAME
+
+# Create database
+az cosmosdb database create --resource-group $RESOURCE_GROUP --name $ACCOUNT_NAME --db-name $DB_NAME
+
+# Create collection
+az cosmosdb collection create --resource-group $RESOURCE_GROUP --name $ACCOUNT_NAME \ 
+                              --db-name $DB_NAME \
+                              --collection $COLLECTION_NAME \ 
+                              --partition-key-path /id \
+                              --throughput 400
+```
