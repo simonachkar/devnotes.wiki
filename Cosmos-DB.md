@@ -41,6 +41,24 @@ A partition key is a value set once a collection is created and it cannot be cha
 
 A partition key organized the data into logical divisions, it can be `userID`, `productId`, etc... You'd want to distribute requests to avoid a **hot partition**, which is a single partition that has a lot more requests than the others.  
 
+## Indexing
+Three modes of indexing in CosmosDB
+* Consistent: index is updated every time a new document is written to the collection. New queries use index right away.
+* Lazy: index is updated at a lower priority. The read and write from the collection take a higher priority. Writes are cheaper because the index is not updated immediately.
+* None: queries are expensive.
+
+## Consistency Level
+Consistency levels allow maximizing the availability and performance of the database.
+ 
+Consistency Level | Guarantees 
+------------------|-----------
+Strong | Reads are guaranteed to return the most recent version of an item.
+Bounded Staleness | Reads lag behind writes by at most k prefixes or t interval.
+Session |  Monotonic reads, monotonic writes, read-your-writes, write-follows-reads.
+Consistent Prefix | Updates returned are some prefix of all the updates, with no gaps.
+Eventual | Out of order reads. Consumes the least amount of request units per operation.
+
+
 # Cosmos DB Cheatsheet 📝
 ```shell
 # Creating a Cosmos DB account
